@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Fiesta 15 - Delfina</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="center">Tarjeta - Delfina 15 años</div>
+    <div class="right">Contacto</div>
+  </header>
+
+  <main class="container">
+    <section class="card-preview">
+      <h1>¡Te invitamos a los 15 de <span id="name">Delfina</span>!</h1>
+      <p class="date">Fecha: <strong id="fecha">Sábado 20 de Diciembre</strong></p>
+      <p class="venue">Lugar: <strong id="lugar">Salón Las Flores - Av. Siempre Viva 123</strong></p>
+
+      <div class="carousel" id="carousel">
+      </div>
+
+      <div class="controls">
+        <button id="prev">◀</button>
+        <button id="next">▶</button>
+        <button id="toggleTheme">Cambiar tema</button>
+      </div>
+    </section>
+
+    <section class="rsvp">
+      <h2>Confirmá tu asistencia</h2>
+      <form id="rsvpForm">
+        <label>Nombre completo
+          <input type="text" id="inputNombre" required placeholder="Ej: María Pérez">
+        </label>
+        <label>Teléfono / WhatsApp
+          <input type="tel" id="inputTelefono" placeholder="Ej: 3511234567">
+        </label>
+        <label>Asistirás?
+          <select id="inputAsiste">
+            <option value="si">Sí</option>
+            <option value="no">No</option>
+            <option value="talvez">Tal vez</option>
+          </select>
+        </label>
+        <label>Mensaje (opcional)
+          <textarea id="inputMensaje" rows="3" placeholder="Mensaje para Delfina..."></textarea>
+        </label>
+        <button type="submit">Enviar confirmación</button>
+      </form>
+
+      <div id="respuesta" class="respuesta" aria-live="polite"></div>
+      <div class="lista" id="listaConfirmados">
+        <h3>Confirmaciones</h3>
+        <ul id="confirmList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Tarjeta interactiva creada para Delfina - 15 años</small>
+  </footer>
+
+  <script>
+    const PROJECT = {
+      name: "Delfina",
+      lugar: "Salón Las Flores - Av. Siempre Viva 123",
+      fecha: "Sábado 20 de Diciembre",
+      images: [
+        "https://i.pinimg.com/564x/1b/6e/3b/1b6e3b9b9b8b3f9b2b7b9b2b9b2b9b2.jpg",
+        "https://i.pinimg.com/564x/2a/7f/4c/2a7f4c8c8c8c8c8c8c8c8c8c8c8c8c8c.jpg",
+        "https://i.pinimg.com/564x/3c/8d/5e/3c8d5e9e9e9e9e9e9e9e9e9e9e9e9e9e.jpg",
+        "https://i.pinimg.com/564x/4d/9e/6f/4d9e6f0f0f0f0f0f0f0f0f0f0f0f0f0f.jpg"
+      ]
+    };
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

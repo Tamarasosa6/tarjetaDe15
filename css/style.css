@@ -1,0 +1,180 @@
+/* Paleta delicada: rosa pastel, beige y detalles dorados */
+:root{
+  --bg:#fff0f5;        /* Fondo suave lavanda */
+  --card:#fff9fc;      /* Fondo de las tarjetas */
+  --accent:#f5a3b5;    /* Rosa pastel para botones y acentos */
+  --accent2:#fbd6c6;   /* Detalle secundario beige/dorado */
+  --text:#3b2a2a;      /* Marrón oscuro suave para texto */
+  --shadow: rgba(0,0,0,0.08);
+}
+
+*{box-sizing:border-box;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.5;}
+.nav{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:16px 24px;
+  background:linear-gradient(90deg,#fce4ec,#fff0f5);
+  font-weight:bold;
+  font-size:16px;
+  border-bottom:2px solid var(--accent2);
+}
+.container{
+  max-width:1000px;
+  margin:30px auto;
+  padding:20px;
+  display:grid;
+  grid-template-columns:1fr 400px;
+  gap:24px;
+}
+@media(max-width:900px){
+  .container{grid-template-columns:1fr;}
+  .right{display:none;}
+}
+.card-preview{
+  background:var(--card);
+  padding:24px;
+  border-radius:20px;
+  box-shadow:0 8px 20px var(--shadow);
+  text-align:center;
+}
+.card-preview h1{
+  font-family: 'Brush Script MT', cursive;
+  font-size:2.2rem;
+  color:var(--accent);
+  margin-bottom:12px;
+}
+.card-preview .date, .card-preview .venue{
+  font-size:1.1rem;
+  margin:6px 0;
+  color:#5c3d3d;
+}
+.carousel{
+  height:280px;
+  border-radius:16px;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg,#fff0f5,#ffeef6);
+  margin-top:12px;
+}
+.carousel img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:16px;
+  transition: transform 0.5s ease;
+}
+.carousel img:hover{
+  transform: scale(1.05);
+}
+.controls{
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  margin-top:16px;
+}
+.controls button{
+  padding:10px 16px;
+  border-radius:12px;
+  border:none;
+  background:var(--accent);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition: background 0.3s ease;
+}
+.controls button:hover{
+  background:var(--accent2);
+  color:var(--text);
+}
+
+.rsvp{
+  background:linear-gradient(180deg,#fff8fa,#fff0f5);
+  padding:20px;
+  border-radius:20px;
+  box-shadow:0 6px 16px var(--shadow);
+}
+.rsvp h2{
+  color:var(--accent);
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align:center;
+  margin-bottom:16px;
+}
+.rsvp form{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.rsvp label{
+  display:flex;
+  flex-direction:column;
+  font-size:14px;
+  color:#5c3d3d;
+}
+.rsvp input, .rsvp textarea, .rsvp select{
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #f5d1d8;
+  outline:none;
+  transition:border 0.3s ease;
+}
+.rsvp input:focus, .rsvp textarea:focus, .rsvp select:focus{
+  border:2px solid var(--accent);
+}
+.rsvp button{
+  padding:12px;
+  border-radius:14px;
+  border:0;
+  background:var(--accent);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  font-size:1rem;
+  transition: background 0.3s ease;
+}
+.rsvp button:hover{
+  background:var(--accent2);
+  color:var(--text);
+}
+.respuesta{
+  margin-top:12px;
+  padding:10px;
+  border-radius:10px;
+  background:#fff6f8;
+  border:1px solid #fcdde1;
+  display:none;
+  font-weight:bold;
+  color:#5c3d3d;
+}
+.lista{
+  margin-top:16px;
+  background:#fffafc;
+  padding:12px;
+  border-radius:12px;
+}
+.lista h3{
+  margin-top:0;
+  color:var(--accent);
+}
+.footer{
+  text-align:center;
+  padding:16px;
+  color:#987777;
+  font-size:0.9rem;
+  margin-top:30px;
+}
+
+/* Dark mode suave */
+body.theme-dark{
+  --bg:#2b1b2f;
+  --card:#3a2a3f;
+  --accent:#ff7ab6;
+  --accent2:#fbd6c6;
+  --text:#f3e6f0;
+  --shadow: rgba(0,0,0,0.4);
+}
+body.theme-dark .nav{
+  background:linear-gradient(90deg,#3a223a,#2b1b2f);
+  color:var(--text);
+}
